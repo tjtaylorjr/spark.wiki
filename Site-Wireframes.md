@@ -15,6 +15,9 @@
 ### Explore Decks
 ![Deck-Browser](https://user-images.githubusercontent.com/62177226/103716847-00130c80-4f92-11eb-86e9-da148466aabb.JPG)
 
+### Explore Cards
+![Card-Page](https://user-images.githubusercontent.com/62177226/103947935-e7783300-5106-11eb-843f-2549ec92b410.JPG)
+
 ### Explore Users
 ![Users](https://user-images.githubusercontent.com/62177226/103732172-de774c80-4fb4-11eb-9914-6b60aecd695f.JPG)
 
